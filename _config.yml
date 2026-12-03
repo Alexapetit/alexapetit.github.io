@@ -20,11 +20,10 @@ author: Alexa Lopez
 ###############################################
 
 navbar-links:
-  About Me: "I am a geospatial scientist with a passion in climate science and data visualization. My past work includes using remote sensing data to document natural disastsers at a large scale. "
+  Home: "https://alexapetit.github.io/"
   Resources:
     - Beautiful Jekyll: "https://beautifuljekyll.com"
     - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://deanattali.com"
 
 ################
 # --- Logo --- #
@@ -97,13 +96,13 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-url-pretty: "MyWebsite.com"
+# url-pretty: "MyWebsite.com"
 
 # Add the website title to the title of every page
 title-on-all-pages: true
 
 # Excerpt word length - Truncate the excerpt of each post on the feed page to the specified number of words
-excerpt_length: 200
+excerpt_length: 500
 
 # Whether or not to show an excerpt for every blog post in the feed page
 feed_show_excerpt: true

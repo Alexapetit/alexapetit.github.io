@@ -131,7 +131,7 @@ navbar-var-length: true
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-page-col: "linear-gradient(0deg,rgba(211, 223, 224, 1) 0%, rgba(182, 239, 242, 1) 32%, rgba(250, 250, 205, 1) 100%)"
+page-col: "#d3dfe0"
 text-col: "#404040"
 link-col: "#4d5bd6"
 hover-col: "#0085A1"
@@ -154,8 +154,8 @@ footer-hover-col: "#0085A1"
 #mobile-theme-col: "#0085A1"
 
 # For any extra visual customization, you can include additional CSS files in every page on your site. List any custom CSS files here
-#site-css:
-#  - "/assets/css/custom-styles.css"
+site-css:
+ - "/assets/css/custom-styles.css"
 
 # If you have common JavaScript files that should be included in every page, list them here
 #site-js:
